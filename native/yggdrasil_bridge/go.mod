@@ -8,7 +8,7 @@ require (
 	github.com/Arceliar/ironwood v0.0.0-20261023231900-0712eccbb962
 	github.com/gologme/log v1.3.0
 	github.com/klauspost/compress v1.20.4
-	github.com/quic-go/quic-go v0.65.0
+	github.com/quic-go/quic-go v0.66.0
 	github.com/wlynxg/anet v0.0.5
 	github.com/yggdrasil-network/yggdrasil-go v0.5.15
 	golang.org/x/crypto v0.58.0
