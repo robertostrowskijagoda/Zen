@@ -4,5 +4,5 @@
 # job "What to run" of ci.yml (tool/ci/ci_plan.py), which runs the Linux
 # build in this image only while both lines are set and the Dockerfile is
 # unchanged. Empty: the job sets up its tools on the runner.
-image=ghcr.io/robertostrowskijagoda/zen-ci@sha256:e7254a16222d116c46e133493ab39a4efc238581aa29f5b98d519b64e64d32d2
-dockerfile-sha256=96c2851568173239eded94ab588f81bdb7c69367114279636a1732dd59defa2b
+image=ghcr.io/robertostrowskijagoda/zen-ci@sha256:978840ffcb7ebaf2088b85bf981bbd7705a6b532665b0e4480a28a714c9d4466
+dockerfile-sha256=58784e860f787a840d5a9367a0c36ac97d4d21eca8dd58d9543237db2a366ed5
